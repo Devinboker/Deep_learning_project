@@ -1,0 +1,66 @@
+{
+  "named_parameters": {
+    "0.weight": {
+      "shape": [
+        64,
+        30
+      ],
+      "requires_grad": true
+    },
+    "0.bias": {
+      "shape": [
+        64
+      ],
+      "requires_grad": true
+    },
+    "3.weight": {
+      "shape": [
+        32,
+        64
+      ],
+      "requires_grad": true
+    },
+    "3.bias": {
+      "shape": [
+        32
+      ],
+      "requires_grad": true
+    },
+    "5.weight": {
+      "shape": [
+        2,
+        32
+      ],
+      "requires_grad": true
+    },
+    "5.bias": {
+      "shape": [
+        2
+      ],
+      "requires_grad": true
+    }
+  },
+  "state_dict_shapes": {
+    "0.weight": [
+      64,
+      30
+    ],
+    "0.bias": [
+      64
+    ],
+    "3.weight": [
+      32,
+      64
+    ],
+    "3.bias": [
+      32
+    ],
+    "5.weight": [
+      2,
+      32
+    ],
+    "5.bias": [
+      2
+    ]
+  }
+}
